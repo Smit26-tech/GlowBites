@@ -1,0 +1,58 @@
+#mynav {
+      margin-top: 18px;
+      display: flex;
+      flex-direction:row;
+      justify-content: center;
+
+    }
+    #navul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    #navli {
+      display: inline-block;
+    }
+    #navli a {
+      display: inline-block;
+      padding: 8px 22px;
+      border: 2px solid #ff7300;
+      border-radius: 8px;
+      background: #fff;
+      color: #ff7300;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    #navli a.active,
+    #navli a:hover {
+      background: #ff7300;
+      color: #fff;
+    }
+    header {
+      background: #ff7300;
+      color: #fff;
+      padding: 18px 0 10px 0;
+      text-align: center;
+      border-radius: 8px;
+      margin: 18px 14px 0 14px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+   #navli span{
+      background-color:  #ff7300;
+      color: white;
+      padding: 3px 3px 3px 3px;
+      border-radius: 2px;
+      margin: 2px;
+    
+    }

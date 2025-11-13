@@ -1,0 +1,165 @@
+
+/* -------------------------------------------------cart------------------------------------------------ */
+.shopping-cart table{
+    text-align: center;
+    width: 100%;
+  
+}
+.shopping-cart table thead th{
+    padding: 1.5rem;
+    font-size: 2rem;
+    color: white;
+    background-color: #ff7300;
+
+}
+.shopping-cart table tbody td{
+    padding: 3.5rem;
+    font-size: 1.5rem;
+    background-color: #FF714B;
+    /* color: white; */
+    /* background-color: #ff7300; */
+    border: black;
+}
+.delete-btn,
+.option-btn{
+background-color: #e63946;   /* Soft red */
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  height: 35px;
+
+  font-size: large;
+  gap: 6px; /* space between icon and text */
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.shopping-cart table input[type="submit"]{
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    font-size: 2rem;
+    background-color: orange;
+    color: white;
+
+}
+.cart-form{
+    display: flex;
+    flex-direction: row;
+ 
+}
+
+/* -------------------------------------------- */
+.shopping-cart table {
+  width: 100%;
+  text-align: center;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.shopping-cart table thead th {
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  color: white;
+  background-color: #ff7300;
+  border: none;
+  border-radius: 3px;
+}
+
+.shopping-cart table tbody td {
+  padding: 2rem 1rem;
+  font-size: 1.4rem;
+  color: #333;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+/* Image styling inside table */
+.shopping-cart table img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Quantity input box */
+.shopping-cart table input[type="number"],
+.shopping-cart table input[type="text"] {
+  width: 50px;
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Update button (orange) */
+.shopping-cart table input[type="submit"] {
+  background-color: #ffa500;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shopping-cart table input[type="submit"]:hover {
+  background-color: #ff8500;
+}
+
+/* Remove button (red) */
+.delete-btn {
+  background-color: #ff6433;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #e63900;
+}
+
+/* Continue shopping & Delete all buttons */
+.shopping-cart .option-btn {
+  background-color: #ffa500;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option-btn:hover {
+  background-color: #ff8500;
+}
+
+/* Grand total row */
+.shopping-cart tfoot td {
+  font-size: 1.5rem;
+  font-weight: 600;
+  background-color: #fff;
+  padding: 1.5rem;
+  border-top: 2px solid #eee;
+}
+
+/* Align Continue Shopping and Delete All */
+.cart-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding: 0 1rem;
+}

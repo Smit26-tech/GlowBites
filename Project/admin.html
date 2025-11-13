@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glowbites Admin Panel</title>
+  <link rel="stylesheet" href="./css/admin.css">
+  <link rel="stylesheet" href="./css/nav.css">
+</head>
+<body>
+  <header id="navbar">
+    <h1>Glowbites Admin Panel</h1>
+  </header>
+  <div class="divider">
+  <aside class="sidebar">
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="#">Manage Menu</a></li>
+      <li><a href="#">Orders</a></li>
+      <li><a href="#">Customers</a></li>
+      <li><a href="#">Reports</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="#">Logout</a></li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-title">Revenue</div>
+        <div class="stat-value">₹32,000</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">Customers</div>
+        <div class="stat-value">50</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">Dishes Available</div>
+        <div class="stat-value">45</div>
+      </div>
+    </div>
+    <section class="orders-section">
+      <h3>Recent Orders</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Items</th>
+            <th>Status</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1001</td>
+            <td>Patel</td>
+            <td>South indians</td>
+            <td>Delivered</td>
+            <td>₹250</td>
+          </tr>
+          <tr>
+            <td>1002</td>
+            <td>Mehta</td>
+            <td>Pizza</td>
+            <td>Preparing</td>
+            <td>₹500</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  </div>
+</body>
+</html>
